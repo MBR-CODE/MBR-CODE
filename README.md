@@ -5,7 +5,7 @@ I build games and the systems behind them. I'm a Computer Engineering student at
 #### Things I've built
 
 - **[Ghost Runner](https://github.com/MBR-CODE/ghost-runner)**: a 3-lane endless runner in TypeScript + LittleJS. Made for EGYCON Halloween 3, where about 200 players logged 8,088 runs.
-- **Seth Wrath**: a third-person boss fight in Unity/C# with combo combat, directional blocking and Behavior Graph boss AI. *(repo coming soon)*
+- **[Set Wrath](https://github.com/MBR-CODE/Set_Wrath)**: my first full game, a third-person boss fight in Unity/C# with combo combat, directional blocking and Behavior Graph boss AI. ([gameplay video](https://youtu.be/ApucY4TMpOk))
 - **Registration Queue System**: the live queue my department used for registration, with about 600 students and 11 advisors. Next.js + Supabase; I led a 4-person team. *(private; ask me for a walkthrough)*
 
 #### Other things I do
