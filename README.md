@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi, I'm Mohammed
 
-<!--
-**MBR-CODE/MBR-CODE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build games and the systems behind them. I'm a Computer Engineering student at AAST (graduating January 2028), founder of the TEKO R&D Club, and working toward running my own game studio one day.
 
-Here are some ideas to get you started:
+#### Things I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Ghost Runner](https://github.com/MBR-CODE/ghost-runner)**: a 3-lane endless runner in TypeScript + LittleJS. Made for EGYCON Halloween 3, where about 200 players logged 8,088 runs.
+- **Seth Wrath**: a third-person boss fight in Unity/C# with combo combat, directional blocking and Behavior Graph boss AI. *(repo coming soon)*
+- **Registration Queue System**: the live queue my department used for registration, with about 600 students and 11 advisors. Next.js + Supabase; I led a 4-person team. *(private; ask me for a walkthrough)*
+
+#### Other things I do
+
+- Founded and lead **TEKO R&D Club** (software and hardware research at AAST)
+- Organized and taught an 8-session **CubeSat** course with the AASTronomy Club
+- Internships: **UPPIT** (digital twin & robotics, web/backend, secure printing) and **FEDIS** (SOC / security monitoring)
+- Embedded projects: ESP32 water-quality monitoring and sorting system, Arduino sensor data acquisition
+
+#### Tools I use
+
+- **Games:** Unity, C#, LittleJS, Behavior Graph, NavMesh, Cinemachine
+- **Languages:** C#, TypeScript/JavaScript, Python, C/C++, Java
+- **Web:** Next.js, React, Node.js/Express, MongoDB (MERN), Supabase/Postgres, Tailwind
+- **Hardware & other:** ESP32/Arduino, MATLAB/Simulink, Git, Linux, networking (CCNA training), SIEM basics
+
+#### Find me
+
+[LinkedIn](https://www.linkedin.com/in/Mbr2005) · Portfolio coming soon
